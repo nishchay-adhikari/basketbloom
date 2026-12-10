@@ -8,19 +8,26 @@
   <meta name="description" content="BasketBloom grocery delivery in Newcastle. Student project.">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
+  <script src="shop.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
+  <p class="promo">Free Newcastle delivery on orders of $60 or more (demo)</p>
   <header class="site-header">
     <a class="logo" href="index.html"><span aria-hidden="true">🧺</span> BasketBloom</a>
+    <form class="find" action="products.html" role="search">
+      <input type="search" name="q" aria-label="Search groceries" placeholder="Search for milk, bread, apples">
+      <button>Search</button>
+    </form>
     <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Main">
       <ul>
         <li><a href="index.html" aria-current="page">Home</a></li>
         <li><a href="about.html">About</a></li>
-        <li><a href="products.html">Products</a></li>
+        <li><a href="products.html">Shop</a></li>
         <li><a href="gallery.html">Gallery</a></li>
         <li><a href="contact.html">Contact</a></li>
+        <li><a href="checkout.html">Cart (<span id="count">0</span>)</a></li>
       </ul>
     </nav>
   </header>
@@ -28,11 +35,21 @@
     <section class="hero">
       <div>
         <h1>BasketBloom</h1>
+        <p class="tag">Fresh groceries, at your door.</p>
         <p>Fresh fruit, vegetables, bread and pantry staples delivered to your door across Newcastle. Choose what you need, pick a delivery time, and spend your evening cooking instead of queuing.</p>
-        <a class="button" href="products.html">Browse groceries</a>
+        <a class="button" href="products.html">Shop now</a>
       </div>
-      <img src="images/delivery.svg" alt="Delivery truck, parcel and house" width="600" height="400">
+      <img data-photo="hero" src="images/delivery.svg" alt="Delivery truck, parcel and house" width="600" height="400">
     </section>
+    <section aria-labelledby="cats">
+      <h2 id="cats">Shop by category</h2>
+      <div class="grid"><a class="card" href="products.html#Vegetables"><img data-photo="vegetables" src="images/vegetables.svg" alt="" width="600" height="400">Vegetables</a><a class="card" href="products.html#Fruit"><img data-photo="fruit" src="images/fruit.svg" alt="" width="600" height="400">Fruit</a><a class="card" href="products.html#Bakery"><img data-photo="bakery" src="images/bakery.svg" alt="" width="600" height="400">Bakery</a><a class="card" href="products.html#Dairy"><img data-photo="dairy" src="images/dairy.svg" alt="" width="600" height="400">Dairy</a></div>
+    </section>
+    <section aria-labelledby="pop">
+      <h2 id="pop">Popular this week</h2>
+      <div class="grid" id="popular"></div>
+    </section>
+    <p class="banner">Free delivery on orders of $60 or more.</p>
     <section class="steps" aria-labelledby="how">
       <h2 id="how">How delivery works</h2>
       <ol>
@@ -43,7 +60,7 @@
     </section>
   </main>
   <footer>
-    <nav class="foot" aria-label="Footer"><a href="index.html">Home</a> <a href="products.html">Products</a> <a href="gallery.html">Gallery</a> <a href="contact.html">Contact</a></nav>
+    <nav class="foot" aria-label="Footer"><a href="index.html">Home</a> <a href="products.html">Shop</a> <a href="gallery.html">Gallery</a> <a href="contact.html">Contact</a></nav>
     <p><strong>BasketBloom</strong>: groceries delivered across Newcastle.</p>
     <p><a href="mailto:hello@basketbloom.example">hello@basketbloom.example</a></p>
     <p>Student project. Not a real business.</p>

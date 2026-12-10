@@ -48,3 +48,32 @@ figure { margin: 0 0 1.5rem; }
 video, audio { width: 100%; max-width: 40rem; height: auto; }
 .foot { width: auto; display: block !important; }
 .foot a { display: inline-block; color: var(--mango); }
+.tools, fieldset { display: grid; gap: .8rem; }
+fieldset { border: 2px solid var(--leaf); border-radius: 1rem; margin: 0 0 1rem; max-width: 32rem; }
+label { display: grid; gap: .2rem; }
+label:has([type="radio"]) { display: block; }
+select { font: inherit; padding: .6rem; }
+.icon { font-size: 4rem; text-align: center; margin: 0; }
+a.card { text-decoration: none; font-weight: 600; text-align: center; }
+.lines { padding: 0; list-style: none; max-width: 32rem; }
+.lines li { display: flex; gap: .5rem; align-items: center; margin-bottom: .5rem; }
+.lines span { flex: 1; }
+.banner { background: var(--mango); padding: 1rem; border-radius: 1rem; text-align: center; font-weight: 600; }
+/* Storefront theme */
+:root { --plum: #14532d; --leaf: #166534; --mango: #fbbf24; --mint: #f7f8f5; }
+.promo { margin: 0; background: var(--mango); text-align: center; font-weight: 600; padding: .3rem; }
+.site-header { background: #fff; box-shadow: 0 2px 10px #0001; }
+.site-header .logo, .site-header nav a { color: var(--leaf); font-weight: 600; }
+.site-header nav a:hover, .site-header nav a[aria-current] { background: var(--leaf); color: #fff; }
+.find { display: flex; flex: 1 1 100%; order: 3; }
+.find input { flex: 1; min-width: 0; border-radius: 2rem 0 0 2rem; }
+.find button { border: 0; background: var(--leaf); color: #fff; padding: 0 1.2rem; border-radius: 0 2rem 2rem 0; }
+.hero { background: linear-gradient(120deg, #dcfce7, #fef3c7); }
+.hero img { transform: none; aspect-ratio: 4 / 3; object-fit: cover; }
+.tag { font-size: 1.5rem; font-weight: 600; margin: 0; }
+.card { transition: transform .2s, box-shadow .2s; }
+.card:hover { transform: translateY(-4px); box-shadow: 0 .8rem 1.6rem #14532d30; }
+.card img, .thumb img, .icon img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.icon { display: grid; place-items: center; min-height: 8rem; }
+.price { font-size: 1.3rem; font-weight: 600; color: var(--leaf); }
+@media (min-width: 64rem) { .find { flex: 1; order: 0; max-width: 26rem; } }

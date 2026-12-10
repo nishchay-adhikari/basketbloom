@@ -8,19 +8,26 @@
   <meta name="description" content="BasketBloom grocery delivery in Newcastle. Student project.">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
+  <script src="shop.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
+  <p class="promo">Free Newcastle delivery on orders of $60 or more (demo)</p>
   <header class="site-header">
     <a class="logo" href="index.html"><span aria-hidden="true">🧺</span> BasketBloom</a>
+    <form class="find" action="products.html" role="search">
+      <input type="search" name="q" aria-label="Search groceries" placeholder="Search for milk, bread, apples">
+      <button>Search</button>
+    </form>
     <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Main">
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
-        <li><a href="products.html">Products</a></li>
+        <li><a href="products.html">Shop</a></li>
         <li><a href="gallery.html" aria-current="page">Gallery</a></li>
         <li><a href="contact.html">Contact</a></li>
+        <li><a href="checkout.html">Cart (<span id="count">0</span>)</a></li>
       </ul>
     </nav>
   </header>
@@ -28,11 +35,11 @@
     <h1>Gallery</h1>
     <p>Select a picture to see a larger version.</p>
     <section class="grid" aria-label="Photo gallery">
-      <button class="thumb" type="button"><img src="images/vegetables.svg" alt="Fresh vegetables" width="600" height="400"></button>
-      <button class="thumb" type="button"><img src="images/fruit.svg" alt="Fresh fruit" width="600" height="400"></button>
-      <button class="thumb" type="button"><img src="images/bakery.svg" alt="Bakery goods" width="600" height="400"></button>
-      <button class="thumb" type="button"><img src="images/dairy.svg" alt="Dairy and eggs" width="600" height="400"></button>
-      <button class="thumb" type="button"><img src="images/delivery.svg" alt="Home delivery" width="600" height="400"></button>
+      <button class="thumb" type="button"><img data-photo="vegetables" src="images/vegetables.svg" alt="Fresh vegetables" width="600" height="400"></button>
+      <button class="thumb" type="button"><img data-photo="fruit" src="images/fruit.svg" alt="Fresh fruit" width="600" height="400"></button>
+      <button class="thumb" type="button"><img data-photo="bakery" src="images/bakery.svg" alt="Bakery goods" width="600" height="400"></button>
+      <button class="thumb" type="button"><img data-photo="dairy" src="images/dairy.svg" alt="Dairy and eggs" width="600" height="400"></button>
+      <button class="thumb" type="button"><img data-photo="delivery" src="images/delivery.svg" alt="Home delivery" width="600" height="400"></button>
     </section>
     <section aria-labelledby="watch">
       <h2 id="watch">Watch and listen</h2>
@@ -48,13 +55,13 @@
       </figure>
     </section>
     <dialog id="viewer" aria-label="Enlarged picture">
-      <img src="images/fruit.svg" alt="">
+      <img data-photo="fruit" src="images/fruit.svg" alt="">
       <p></p>
       <form method="dialog"><button class="button">Close</button></form>
     </dialog>
   </main>
   <footer>
-    <nav class="foot" aria-label="Footer"><a href="index.html">Home</a> <a href="products.html">Products</a> <a href="gallery.html">Gallery</a> <a href="contact.html">Contact</a></nav>
+    <nav class="foot" aria-label="Footer"><a href="index.html">Home</a> <a href="products.html">Shop</a> <a href="gallery.html">Gallery</a> <a href="contact.html">Contact</a></nav>
     <p><strong>BasketBloom</strong>: groceries delivered across Newcastle.</p>
     <p><a href="mailto:hello@basketbloom.example">hello@basketbloom.example</a></p>
     <p>Student project. Not a real business.</p>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cart and checkout | BasketBloom</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Figtree:wght@400;600&display=swap">
+  <meta name="description" content="BasketBloom grocery delivery in Newcastle. Student project.">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <script src="shop.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <p class="promo">Free Newcastle delivery on orders of $60 or more (demo)</p>
+  <header class="site-header">
+    <a class="logo" href="index.html"><span aria-hidden="true">🧺</span> BasketBloom</a>
+    <form class="find" action="products.html" role="search">
+      <input type="search" name="q" aria-label="Search groceries" placeholder="Search for milk, bread, apples">
+      <button>Search</button>
+    </form>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html">Shop</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="checkout.html" aria-current="page">Cart (<span id="count">0</span>)</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <h1>Your cart</h1>
+    <p><strong>Demo store:</strong> no order is placed and no money is taken. Please do not enter real details.</p>
+    <ul id="lines" class="lines"></ul>
+    <p id="totals" role="status"></p>
+    <form id="checkout">
+      <fieldset>
+        <legend>1. Delivery</legend>
+        <label>Full name <input name="fullname" required ></label>
+        <label>Street address <input name="address" required ></label>
+        <label>Postcode (4 digits) <input name="postcode" required inputmode="numeric" pattern="[0-9]{4}"></label>
+        <label>Delivery time <select name="slot" required><option value="">Choose a time</option><option>Tomorrow, 9 am to 12 pm</option><option>Tomorrow, 5 pm to 8 pm</option></select></label>
+      </fieldset>
+      <fieldset>
+        <legend>2. Payment method</legend>
+        <label><input type="radio" name="pay" value="Card" checked> Card</label>
+        <label><input type="radio" name="pay" value="PayPal"> PayPal (simulated)</label>
+        <label><input type="radio" name="pay" value="Cash on delivery"> Cash on delivery</label>
+        <div id="card">
+          <p>Use the test card 4242 4242 4242 4242 only.</p>
+        <label>Test card number <input name="number" required inputmode="numeric" pattern="4242 ?4242 ?4242 ?4242"></label>
+        <label>Expiry (MM/YY) <input name="expiry" required pattern="(0[1-9]|1[0-2])/[0-9]{2}"></label>
+        <label>CVC (any 3 digits) <input name="cvc" required pattern="[0-9]{3}"></label>
+        </div>
+      </fieldset>
+      <button class="button" type="submit">Place demo order</button>
+      <p id="result" role="status"></p>
+    </form>
+  </main>
+  <footer>
+    <nav class="foot" aria-label="Footer"><a href="index.html">Home</a> <a href="products.html">Shop</a> <a href="gallery.html">Gallery</a> <a href="contact.html">Contact</a></nav>
+    <p><strong>BasketBloom</strong>: groceries delivered across Newcastle.</p>
+    <p><a href="mailto:hello@basketbloom.example">hello@basketbloom.example</a></p>
+    <p>Student project. Not a real business.</p>
+  </footer>
+</body>
+</html>

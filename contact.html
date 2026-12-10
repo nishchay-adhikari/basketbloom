@@ -8,19 +8,26 @@
   <meta name="description" content="BasketBloom grocery delivery in Newcastle. Student project.">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
+  <script src="shop.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
+  <p class="promo">Free Newcastle delivery on orders of $60 or more (demo)</p>
   <header class="site-header">
     <a class="logo" href="index.html"><span aria-hidden="true">🧺</span> BasketBloom</a>
+    <form class="find" action="products.html" role="search">
+      <input type="search" name="q" aria-label="Search groceries" placeholder="Search for milk, bread, apples">
+      <button>Search</button>
+    </form>
     <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Main">
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
-        <li><a href="products.html">Products</a></li>
+        <li><a href="products.html">Shop</a></li>
         <li><a href="gallery.html">Gallery</a></li>
         <li><a href="contact.html" aria-current="page">Contact</a></li>
+        <li><a href="checkout.html">Cart (<span id="count">0</span>)</a></li>
       </ul>
     </nav>
   </header>
@@ -43,7 +50,7 @@
     </form>
   </main>
   <footer>
-    <nav class="foot" aria-label="Footer"><a href="index.html">Home</a> <a href="products.html">Products</a> <a href="gallery.html">Gallery</a> <a href="contact.html">Contact</a></nav>
+    <nav class="foot" aria-label="Footer"><a href="index.html">Home</a> <a href="products.html">Shop</a> <a href="gallery.html">Gallery</a> <a href="contact.html">Contact</a></nav>
     <p><strong>BasketBloom</strong>: groceries delivered across Newcastle.</p>
     <p><a href="mailto:hello@basketbloom.example">hello@basketbloom.example</a></p>
     <p>Student project. Not a real business.</p>
