@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery | BasketBloom</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Figtree:wght@400;600&display=swap">
+  <meta name="description" content="BasketBloom grocery delivery in Newcastle. Student project.">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="logo" href="index.html"><span aria-hidden="true">🧺</span> BasketBloom</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <h1>Gallery</h1>
+    <p>Select a picture to see a larger version.</p>
+    <section class="grid" aria-label="Photo gallery">
+      <button class="thumb" type="button"><img src="images/vegetables.svg" alt="Fresh vegetables" width="600" height="400"></button>
+      <button class="thumb" type="button"><img src="images/fruit.svg" alt="Fresh fruit" width="600" height="400"></button>
+      <button class="thumb" type="button"><img src="images/bakery.svg" alt="Bakery goods" width="600" height="400"></button>
+      <button class="thumb" type="button"><img src="images/dairy.svg" alt="Dairy and eggs" width="600" height="400"></button>
+      <button class="thumb" type="button"><img src="images/delivery.svg" alt="Home delivery" width="600" height="400"></button>
+    </section>
+    <section aria-labelledby="watch">
+      <h2 id="watch">Watch and listen</h2>
+      <figure>
+        <video controls preload="metadata" width="640" height="360" aria-describedby="video-text">
+          <source src="media/how-it-works.mp4" type="video/mp4">
+        </video>
+        <figcaption id="video-text">Silent video showing three steps: fill your basket, pick a delivery time, unpack at your door.</figcaption>
+      </figure>
+      <figure>
+        <audio controls preload="none" src="media/doorbell.mp3" aria-describedby="audio-text"></audio>
+        <figcaption id="audio-text">Our delivery sound: a short two-note doorbell chime.</figcaption>
+      </figure>
+    </section>
+    <dialog id="viewer" aria-label="Enlarged picture">
+      <img src="images/fruit.svg" alt="">
+      <p></p>
+      <form method="dialog"><button class="button">Close</button></form>
+    </dialog>
+  </main>
+  <footer>
+    <nav class="foot" aria-label="Footer"><a href="index.html">Home</a> <a href="products.html">Products</a> <a href="gallery.html">Gallery</a> <a href="contact.html">Contact</a></nav>
+    <p><strong>BasketBloom</strong>: groceries delivered across Newcastle.</p>
+    <p><a href="mailto:hello@basketbloom.example">hello@basketbloom.example</a></p>
+    <p>Student project. Not a real business.</p>
+  </footer>
+</body>
+</html>

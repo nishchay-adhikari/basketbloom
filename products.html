@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Products | BasketBloom</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Figtree:wght@400;600&display=swap">
+  <meta name="description" content="BasketBloom grocery delivery in Newcastle. Student project.">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="logo" href="index.html"><span aria-hidden="true">🧺</span> BasketBloom</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html" aria-current="page">Products</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <h1>Our groceries</h1>
+    <p>Sample products and prices.</p>
+    <section class="grid" aria-label="Product categories">
+      <article class="card">
+        <img src="images/vegetables.svg" alt="Broccoli, carrot and tomato" width="600" height="400">
+        <h2>Vegetable box</h2>
+        <p>Seasonal vegetables. $24</p>
+      </article>
+      <article class="card">
+        <img src="images/fruit.svg" alt="Apple, banana and grapes" width="600" height="400">
+        <h2>Fruit box</h2>
+        <p>A week of snacks. $22</p>
+      </article>
+      <article class="card">
+        <img src="images/bakery.svg" alt="Baguette, croissant and loaf" width="600" height="400">
+        <h2>Bakery bundle</h2>
+        <p>Bread and pastries. $16</p>
+      </article>
+      <article class="card">
+        <img src="images/dairy.svg" alt="Milk, cheese and eggs" width="600" height="400">
+        <h2>Dairy and eggs</h2>
+        <p>Fridge basics. $18</p>
+      </article>
+    </section>
+  </main>
+  <footer>
+    <nav class="foot" aria-label="Footer"><a href="index.html">Home</a> <a href="products.html">Products</a> <a href="gallery.html">Gallery</a> <a href="contact.html">Contact</a></nav>
+    <p><strong>BasketBloom</strong>: groceries delivered across Newcastle.</p>
+    <p><a href="mailto:hello@basketbloom.example">hello@basketbloom.example</a></p>
+    <p>Student project. Not a real business.</p>
+  </footer>
+</body>
+</html>
