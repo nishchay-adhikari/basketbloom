@@ -86,3 +86,6 @@ a.card { text-decoration: none; font-weight: 600; text-align: center; }
   background: url("images/basketbloom-logo.png") left center / contain no-repeat;
 }
 .logo span { display: none; }
+/* Quantity control */
+.quantity { display: flex; align-items: center; gap: 1rem; }
+.quantity span { font-weight: 600; font-size: 1.2rem; }
