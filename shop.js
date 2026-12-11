@@ -49,7 +49,31 @@ function productCard([name, , price, icon]) {
   photo.alt = name;
   photo.onload = () => card.querySelector(".icon").replaceChildren(photo);
   photo.src = `images/photos/${slug(name)}.jpg`;
-  card.append(button("Add to cart", `Add ${name} to cart`, () => change(name, 1)));
+  // Shows "Add to cart" first, then a minus / quantity / plus control
+  const controls = document.createElement("div");
+  controls.className = "quantity";
+  const draw = (focus) => {
+    const add = button("Add to cart", `Add ${name} to cart`, () => update(1, 2));
+    if (!cart[name]) {
+      controls.replaceChildren(add);
+    } else {
+      const amount = document.createElement("span");
+      amount.textContent = cart[name];
+      amount.setAttribute("aria-label", `${cart[name]} in cart`);
+      controls.replaceChildren(
+        button("−", `Remove one ${name}`, () => update(-1, 0)),
+        amount,
+        button("+", `Add one ${name}`, () => update(1, 2)));
+    }
+    // Keep keyboard focus on the control that was just used
+    if (focus !== undefined) (controls.children[focus] || controls.firstChild).focus();
+  };
+  const update = (step, focus) => {
+    change(name, step);
+    draw(focus);
+  };
+  draw();
+  card.append(controls);
   return card;
 }
 
